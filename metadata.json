@@ -1,0 +1,6 @@
+{
+  "name": "DiabetesFreeLife - Dr. Prattay Ghosh | Best Diabetologist in Kolkata",
+  "description": "Premium clinic website for DiabetesFreeLife led by Dr. Prattay Ghosh, top diabetes specialist in Kolkata. Continuous glucose monitoring, personalized treatment plans, quick chat & appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
